@@ -1,0 +1,31 @@
+cabal-version:      3.0
+build-type:         Simple
+
+name:               tikz-tsftl
+version:            0.1.0.0
+category:           language
+synopsis:           Haskell TikZ interface for personal diagram generation use
+
+license:            BSD-3-Clause
+license-file:       LICENSE
+
+extra-doc-files:    README.md
+
+library
+
+    build-depends:       base >= 4.22 && < 4.23
+
+    hs-source-dirs:      src
+
+    default-language:    Haskell2010
+
+    exposed-modules:     TikZ.Color
+                         TikZ.AST
+
+    ghc-options:         -Wall
+                         -Wall-missed-specializations
+                         -Werror
+                         -O2
+                         -fexpose-all-unfoldings
+                         -fspecialize-aggressively
+                         -fllvm
