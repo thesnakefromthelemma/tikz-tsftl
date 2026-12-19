@@ -8,7 +8,7 @@
 !flake.nix
 !flake.lock
 
-!tikz.cabal
+!tikz-tsftl.cabal
 !cabal.project.freeze
 !Setup.hs
 
